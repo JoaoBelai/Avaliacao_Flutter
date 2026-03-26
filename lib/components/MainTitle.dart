@@ -6,6 +6,6 @@ class MainTitle extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Text(title, style: TextStyle(color: Color.fromARGB(255, 28, 86, 115), fontSize: 36, fontWeight: FontWeight.w700));
+    return Text(title, style: Theme.of(context).textTheme.bodyLarge);
   }
 }
